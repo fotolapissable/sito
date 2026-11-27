@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fotolapissable — Michele Cipriano | Fotografia naturalistica e fine art, Etna e Sicilia</title>
+<meta name="description" content="Fotografia naturalistica e fine art di Michele Cipriano: Etna, macro, Sicilia e viaggi. Stampe fine art, licenze stock e collaborazioni.">
+<style>
+  :root{
+    --bg: #15120f;
+    --bg-alt: #1c1815;
+    --ink: #f3ede4;
+    --ink-dim: #c9bfb0;
+    --amber: #C8813A;
+    --amber-soft: rgba(200,129,58,0.15);
+    --line: rgba(243,237,228,0.12);
+    --maxw: 1100px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height:1.6;
+  }
+  a{color:var(--amber); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  header{
+    position:sticky; top:0; z-index:10;
+    background:rgba(21,18,15,0.92);
+    backdrop-filter: blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:14px; padding-bottom:14px;
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand svg{width:34px; height:34px; flex-shrink:0;}
+  .brand span{font-size:1.15rem; letter-spacing:0.04em; font-weight:600;}
+  nav ul{list-style:none; display:flex; gap:26px; margin:0; padding:0;}
+  nav ul a{color:var(--ink-dim); font-size:0.95rem;}
+  nav ul a:hover{color:var(--amber);}
+  .nav-cta{
+    background:var(--amber); color:#15120f !important; padding:9px 18px;
+    border-radius:4px; font-weight:600; font-size:0.9rem; white-space:nowrap;
+  }
+  .nav-cta:hover{text-decoration:none; opacity:0.9;}
+  @media (max-width:720px){
+    nav ul{display:none;}
+  }
+
+  .hero{
+    padding:90px 0 70px;
+    text-align:center;
+    background:
+      radial-gradient(ellipse at 50% -10%, var(--amber-soft), transparent 60%);
+  }
+  .hero svg.logo-lg{width:96px; height:96px; margin-bottom:22px;}
+  .hero h1{
+    font-size:clamp(2rem, 5vw, 3.2rem);
+    margin:0 0 14px;
+    font-weight:700;
+    letter-spacing:0.01em;
+  }
+  .hero p.tagline{
+    color:var(--ink-dim);
+    font-size:1.15rem;
+    max-width:620px;
+    margin:0 auto 34px;
+  }
+  .cta-row{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+  .btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:4px;
+    font-weight:600;
+    font-size:1rem;
+  }
+  .btn-primary{background:var(--amber); color:#15120f;}
+  .btn-primary:hover{opacity:0.9; text-decoration:none;}
+  .btn-ghost{border:1px solid var(--line); color:var(--ink);}
+  .btn-ghost:hover{border-color:var(--amber); color:var(--amber); text-decoration:none;}
+
+  section{padding:64px 0; border-top:1px solid var(--line);}
+  h2{
+    font-size:1.7rem; margin:0 0 10px; letter-spacing:0.01em;
+  }
+  .eyebrow{
+    color:var(--amber); text-transform:uppercase; letter-spacing:0.12em;
+    font-size:0.78rem; font-weight:700; margin:0 0 8px;
+  }
+  .section-lead{color:var(--ink-dim); max-width:640px; margin:0 0 34px;}
+
+  .about{display:grid; grid-template-columns: 1.1fr 1fr; gap:48px; align-items:center;}
+  @media (max-width:800px){.about{grid-template-columns:1fr;}}
+  .about-photo{
+    aspect-ratio:4/5; border-radius:6px; overflow:hidden;
+    background:linear-gradient(145deg, var(--bg-alt), #0d0b09);
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--ink-dim); font-size:0.85rem; text-align:center; padding:20px;
+  }
+
+  .galleries{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:20px;
+  }
+  .gcard{
+    border:1px solid var(--line); border-radius:6px; overflow:hidden;
+    background:var(--bg-alt); transition:transform .15s ease, border-color .15s ease;
+  }
+  .gcard:hover{transform:translateY(-3px); border-color:var(--amber);}
+  .gcard .thumb{
+    aspect-ratio:4/3;
+    background:linear-gradient(145deg, rgba(200,129,58,0.22), rgba(200,129,58,0.04));
+    display:flex; align-items:center; justify-content:center;
+    color:var(--amber); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase;
+  }
+  .gcard .label{padding:14px 16px;}
+  .gcard .label h3{margin:0 0 4px; font-size:1.02rem;}
+  .gcard .label p{margin:0; color:var(--ink-dim); font-size:0.85rem;}
+
+  .shop-box{
+    background:var(--bg-alt); border:1px solid var(--line); border-radius:8px;
+    padding:36px; text-align:center;
+  }
+  .shop-box h2{margin-bottom:14px;}
+  .shop-box p{color:var(--ink-dim); max-width:560px; margin:0 auto 26px;}
+
+  .locali{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:20px;}
+  .lcard{
+    border:1px solid var(--line); border-radius:6px; padding:22px; background:var(--bg-alt);
+  }
+  .lcard h3{margin:0 0 8px; font-size:1rem;}
+  .lcard p{margin:0 0 14px; color:var(--ink-dim); font-size:0.9rem;}
+
+  .diffusa{
+    display:flex; gap:24px; align-items:flex-start; flex-wrap:wrap;
+    border:1px dashed var(--line); border-radius:8px; padding:28px; background:var(--bg-alt);
+  }
+  .diffusa .pill{
+    background:var(--amber-soft); color:var(--amber); font-size:0.72rem; font-weight:700;
+    text-transform:uppercase; letter-spacing:0.08em; padding:4px 10px; border-radius:20px;
+    display:inline-block; margin-bottom:10px;
+  }
+
+  .social-row{display:flex; gap:14px; flex-wrap:wrap;}
+  .social-row a{
+    border:1px solid var(--line); border-radius:4px; padding:10px 18px; color:var(--ink);
+    font-size:0.9rem;
+  }
+  .social-row a:hover{border-color:var(--amber); color:var(--amber); text-decoration:none;}
+
+  footer{
+    border-top:1px solid var(--line); padding:36px 0; color:var(--ink-dim); font-size:0.85rem;
+  }
+  footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#C8813A" stroke-width="4"/>
+        <circle cx="50" cy="50" r="36" fill="none" stroke="#C8813A" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="63" cy="40" r="9" fill="#C8813A"/>
+        <path d="M18 72 L42 32 L54 52 L62 40 L82 72 Z" fill="#15120f" stroke="#f3ede4" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M54 30 Q60 22 52 14" fill="none" stroke="#f3ede4" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+      </svg>
+      <span>fotolapissable</span>
+    </div>
+    <ul>
+      <li><a href="#chi-sono">Chi sono</a></li>
+      <li><a href="#gallerie">Gallerie</a></li>
+      <li><a href="#progetti">Progetti</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+    <a class="nav-cta" href="https://www.saal-digital.net/profiles/fotolapissable/" target="_blank" rel="noopener">Compra una stampa</a>
+  </nav>
+</header>
+
+<section class="hero" style="border-top:none;">
+  <div class="wrap">
+    <svg class="logo-lg" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="#C8813A" stroke-width="4"/>
+      <circle cx="50" cy="50" r="36" fill="none" stroke="#C8813A" stroke-width="1.4" opacity="0.5"/>
+      <circle cx="63" cy="40" r="9" fill="#C8813A"/>
+      <path d="M18 72 L42 32 L54 52 L62 40 L82 72 Z" fill="#15120f" stroke="#f3ede4" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M54 30 Q60 22 52 14" fill="none" stroke="#f3ede4" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+    </svg>
+    <h1>Fotografia naturalistica e fine art<br>tra l'Etna e il mar Ionio</h1>
+    <p class="tagline">Michele Cipriano — oltre dieci anni a fotografare la luce dell'alba e del tramonto, dal vulcano in eruzione al dettaglio di un insetto. Stampe fine art, licenze fotografiche e progetti sul territorio.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.saal-digital.net/profiles/fotolapissable/" target="_blank" rel="noopener">Sfoglia le gallerie e le stampe</a>
+      <a class="btn btn-ghost" href="#chi-sono">Chi sono</a>
+    </div>
+  </div>
+</section>
+
+<section id="chi-sono">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">Chi sono</p>
+      <h2>Fotografo naturalista, basato a Riposto</h2>
+      <p>Vivo e lavoro a Riposto, sul versante ionico dell'Etna. Da oltre dieci anni racconto questo territorio — il vulcano, la macchia mediterranea, la costa — insieme a soggetti macro (insetti e fiori) e ai luoghi che visito in viaggio, dal Marocco alla Sicilia più nascosta.</p>
+      <p>Scatto con Canon R5. Le mie fotografie sono disponibili come stampe fine art e tramite licenza stock (Alamy, Adobe Stock, Shutterstock). Sono inoltre Google Local Guide di livello 6, con milioni di visualizzazioni sulle foto del territorio.</p>
+      <p>Lavoro anche su progetti di comunità legati al territorio, come il percorso costiero <a href="https://apps.fotolapissable.it/museo-del-mare/" target="_blank" rel="noopener">Museo Diffuso del Mare</a> e una suite di app gratuite per chi visita o vive in zona.</p>
+    </div>
+    <div class="about-photo">Spazio per una tua foto ritratto o un self-portrait sul campo<br><br>(sostituisci questo blocco con un'immagine reale)</div>
+  </div>
+</section>
+
+<section id="gallerie">
+  <div class="wrap">
+    <p class="eyebrow">Gallerie</p>
+    <h2>Dove la luce incontra l'Etna</h2>
+    <p class="section-lead">Una selezione dei filoni principali del mio lavoro. Ogni galleria è ordinabile come stampa fine art sul mio profilo Saal Digital.</p>
+    <div class="galleries">
+      <div class="gcard">
+        <div class="thumb">Etna</div>
+        <div class="label"><h3>Etna &amp; paesaggi vulcanici</h3><p>Eruzioni, lava, luce d'alba sul vulcano.</p></div>
+      </div>
+      <div class="gcard">
+        <div class="thumb">Macro</div>
+        <div class="label"><h3>Macro — insetti e fiori</h3><p>Il dettaglio minimo della natura siciliana.</p></div>
+      </div>
+      <div class="gcard">
+        <div class="thumb">Mare di Sicilia</div>
+        <div class="label"><h3>Mare di Sicilia</h3><p>La costa ionica tra Riposto e Torre Archirafi.</p></div>
+      </div>
+      <div class="gcard">
+        <div class="thumb">Marocco</div>
+        <div class="label"><h3>Marocco &amp; viaggi</h3><p>Reportage di viaggio e luoghi lontani.</p></div>
+      </div>
+    </div>
+    <div class="cta-row" style="margin-top:30px;">
+      <a class="btn btn-primary" href="https://www.saal-digital.net/profiles/fotolapissable/" target="_blank" rel="noopener">Vedi tutte le gallerie e ordina una stampa</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="shop-box">
+      <p class="eyebrow">Stampe fine art</p>
+      <h2>Porta a casa un pezzo di Etna</h2>
+      <p>Le stampe sono realizzate e spedite dal laboratorio professionale Saal Digital, su carta fine art o su supporti premium. Scegli la foto che ti emoziona e ordina direttamente dal mio profilo.</p>
+      <a class="btn btn-primary" href="https://www.saal-digital.net/profiles/fotolapissable/" target="_blank" rel="noopener">Vai al negozio</a>
+    </div>
+  </div>
+</section>
+
+<section id="progetti">
+  <div class="wrap">
+    <p class="eyebrow">Progetti sul territorio</p>
+    <h2>Non solo fotografia</h2>
+    <p class="section-lead">Sviluppo anche strumenti gratuiti per chi vive o visita la zona di Riposto e dell'Etna — un modo per restituire valore al territorio che fotografo.</p>
+    <div class="locali">
+      <div class="lcard">
+        <h3>Etna Trails</h3>
+        <p>App gratuita per le escursioni sull'Etna: sentieri, tracce GPS, quota neve.</p>
+        <a href="https://apps.fotolapissable.it/" target="_blank" rel="noopener">Scopri l'app →</a>
+      </div>
+      <div class="lcard">
+        <h3>Riposto Guide</h3>
+        <p>Guida locale gratuita a Riposto: cosa vedere, navetta cittadina, mappe.</p>
+        <a href="https://apps.fotolapissable.it/" target="_blank" rel="noopener">Scopri l'app →</a>
+      </div>
+      <div class="lcard">
+        <h3>Meteo Riposto</h3>
+        <p>Meteo e radar in tempo reale dedicati al territorio di Riposto.</p>
+        <a href="https://apps.fotolapissable.it/" target="_blank" rel="noopener">Scopri l'app →</a>
+      </div>
+      <div class="lcard">
+        <h3>Museo Diffuso del Mare</h3>
+        <p>Percorso costiero narrato tra Riposto e Torre Archirafi, con l'associazione Riposto è Mare.</p>
+        <a href="https://apps.fotolapissable.it/museo-del-mare/" target="_blank" rel="noopener">Scopri il percorso →</a>
+      </div>
+    </div>
+
+    <div class="diffusa" style="margin-top:30px;">
+      <div>
+        <span class="pill">In arrivo</span>
+        <h3 style="margin:0 0 8px;">Galleria Diffusa</h3>
+        <p style="margin:0; color:var(--ink-dim); max-width:620px;">Un'iniziativa per prestare opere fine art a locali, B&amp;B e attività della zona, con etichetta e QR verso questo sito — visibilità per loro, per me, e per chi visita il territorio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap">
+    <p class="eyebrow">Contatti</p>
+    <h2>Scrivimi per commissioni, licenze o collaborazioni</h2>
+    <p class="section-lead">Per stampe personalizzate, progetti su misura, licenze fotografiche o collaborazioni sul territorio, scrivimi direttamente.</p>
+    <div class="social-row">
+      <a href="mailto:info@fotolapissable.it">✉ info@fotolapissable.it</a>
+      <a href="https://www.instagram.com/fotolapissable_official/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">Behance (inserisci link)</a>
+      <a href="#" target="_blank" rel="noopener">LinkedIn (inserisci link)</a>
+      <a href="#" target="_blank" rel="noopener">YouTube (inserisci link)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> fotolapissable — Michele Cipriano</span>
+    <span>Riposto, Sicilia</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
