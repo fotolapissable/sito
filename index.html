@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>fotolapissable — Michele Cipriano | Fotografia naturalistica e fine art, Etna e Sicilia</title>
 <meta name="description" content="Fotografia naturalistica e fine art di Michele Cipriano: Etna, macro, Sicilia e viaggi. Stampe fine art, licenze stock e collaborazioni.">
+<link rel="canonical" href="https://www.fotolapissable.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="fotolapissable">
+<meta property="og:title" content="fotolapissable — Michele Cipriano | Fotografia naturalistica e fine art, Etna e Sicilia">
+<meta property="og:description" content="Fotografia naturalistica e fine art di Michele Cipriano: Etna, macro, Sicilia e viaggi. Stampe fine art, licenze stock e collaborazioni.">
+<meta property="og:url" content="https://www.fotolapissable.it/">
+<meta property="og:image" content="https://www.fotolapissable.it/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="fotolapissable — Michele Cipriano | Fotografia naturalistica e fine art, Etna e Sicilia">
+<meta name="twitter:description" content="Fotografia naturalistica e fine art di Michele Cipriano: Etna, macro, Sicilia e viaggi. Stampe fine art, licenze stock e collaborazioni.">
+<meta name="twitter:image" content="https://www.fotolapissable.it/images/og-image.jpg">
 <style>
   :root{
     --bg: #15120f;
@@ -109,8 +122,10 @@
   }
 
   .galleries{
-    display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:20px;
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:20px;
   }
+  @media (max-width:860px){ .galleries{ grid-template-columns:repeat(2, 1fr); } }
+  @media (max-width:560px){ .galleries{ grid-template-columns:1fr; } }
   a.gcard{
     display:block; color:inherit; text-decoration:none;
     border:1px solid var(--line); border-radius:6px; overflow:hidden;
@@ -256,6 +271,10 @@
       <a class="gcard" href="https://www.saal-digital.net/share/XSgAVLx/" target="_blank" rel="noopener">
         <div class="thumb"><img src="images/luna.jpg" alt="Scogliera e faro al chiaro di luna, costa ionica"></div>
         <div class="label"><h3>Albe e tramonti di luna</h3><p>Notti chiare e luce lunare sull'Etna e sullo Ionio.</p></div>
+      </a>
+      <a class="gcard" href="https://www.saal-digital.net/share/E9EnZNr/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/etna-doppia-anima.jpg" alt="Riposto di notte con luna piena e fumo dall'Etna sullo sfondo"></div>
+        <div class="label"><h3>Etna, doppia anima</h3><p>Lava e neve, fuoco e quiete: le due facce del vulcano.</p></div>
       </a>
     </div>
     <div class="cta-row" style="margin-top:30px;">
