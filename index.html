@@ -111,17 +111,27 @@
   .galleries{
     display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:20px;
   }
-  .gcard{
+  a.gcard{
+    display:block; color:inherit; text-decoration:none;
     border:1px solid var(--line); border-radius:6px; overflow:hidden;
     background:var(--bg-alt); transition:transform .15s ease, border-color .15s ease;
   }
-  .gcard:hover{transform:translateY(-3px); border-color:var(--amber);}
+  a.gcard:hover{transform:translateY(-3px); border-color:var(--amber); text-decoration:none;}
   .gcard .thumb{
     aspect-ratio:4/3;
     overflow:hidden;
   }
   .gcard .thumb img{
     width:100%; height:100%; object-fit:cover; display:block;
+  }
+  .gcard .thumb.placeholder{
+    background:linear-gradient(145deg, rgba(200,129,58,0.22), rgba(200,129,58,0.04));
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    color:var(--amber); font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase;
+    text-align:center; padding:14px; gap:4px;
+  }
+  .gcard .thumb.placeholder small{
+    text-transform:none; letter-spacing:normal; color:var(--ink-dim); font-size:0.75rem;
   }
   .gcard .label{padding:14px 16px;}
   .gcard .label h3{margin:0 0 4px; font-size:1.02rem;}
@@ -227,22 +237,26 @@
     <h2>Dove la luce incontra l'Etna</h2>
     <p class="section-lead">Una selezione dei filoni principali del mio lavoro. Ogni galleria è ordinabile come stampa fine art sul mio profilo Saal Digital.</p>
     <div class="galleries">
-      <div class="gcard">
+      <a class="gcard" href="https://www.saal-digital.net/share/xdCCuGu/" target="_blank" rel="noopener">
         <div class="thumb"><img src="images/etna.jpg" alt="Etna, tramonto tra le nuvole"></div>
         <div class="label"><h3>Etna &amp; paesaggi vulcanici</h3><p>Eruzioni, lava, luce d'alba sul vulcano.</p></div>
-      </div>
-      <div class="gcard">
+      </a>
+      <a class="gcard" href="https://www.saal-digital.net/share/NpMVf5v/" target="_blank" rel="noopener">
         <div class="thumb"><img src="images/macro.jpg" alt="Macro di una cavalletta su una felce"></div>
         <div class="label"><h3>Macro — insetti e fiori</h3><p>Il dettaglio minimo della natura siciliana.</p></div>
-      </div>
-      <div class="gcard">
-        <div class="thumb"><img src="images/mare.jpg" alt="Scogliera e faro al chiaro di luna, costa ionica"></div>
+      </a>
+      <a class="gcard" href="https://www.saal-digital.net/share/peLN7fq/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/mare.jpg" alt="Alba rossa sul mare, costa ionica"></div>
         <div class="label"><h3>Mare di Sicilia</h3><p>La costa ionica tra Riposto e Torre Archirafi.</p></div>
-      </div>
-      <div class="gcard">
+      </a>
+      <a class="gcard" href="https://www.saal-digital.net/share/4AcHMrv/" target="_blank" rel="noopener">
         <div class="thumb"><img src="images/marocco.jpg" alt="Carovana di cammelli sulla spiaggia al tramonto, Marocco"></div>
-        <div class="label"><h3>Marocco &amp; viaggi</h3><p>Reportage di viaggio e luoghi lontani.</p></div>
-      </div>
+        <div class="label"><h3>Viaggi</h3><p>Sicilia, Marocco e altre mete fuori dal vulcano.</p></div>
+      </a>
+      <a class="gcard" href="https://www.saal-digital.net/share/XSgAVLx/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/luna.jpg" alt="Scogliera e faro al chiaro di luna, costa ionica"></div>
+        <div class="label"><h3>Albe e tramonti di luna</h3><p>Notti chiare e luce lunare sull'Etna e sullo Ionio.</p></div>
+      </a>
     </div>
     <div class="cta-row" style="margin-top:30px;">
       <a class="btn btn-primary" href="https://www.saal-digital.net/profiles/fotolapissable/" target="_blank" rel="noopener">Vedi tutte le gallerie e ordina una stampa</a>
